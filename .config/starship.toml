@@ -1,11 +1,23 @@
-command_timeout = 10000
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = "$all$fill$cmd_duration$status$time$line_break$character"
+
+command_timeout = 10_000
+
+[aws]
+disabled = true
+
+[gcloud]
+disabled = true
+
+[terraform]
+symbol = "TF "
+
+[rust]
+disabled = true
 
 [battery]
-full_symbol = "• "
-charging_symbol = "⇡ "
-discharging_symbol = "⇣ "
-unknown_symbol = "❓ "
-empty_symbol = "❗ "
+disabled = true
 
 [directory]
 truncation_length = 0
@@ -22,8 +34,14 @@ time_format = "%Y-%m-%d %a %T"
 
 [hostname]
 disabled = false
-ssh_only = false
+ssh_only = true
 
 [username]
 disabled = false
 show_always = true
+
+[git_status]
+disabled = true
+
+[status]
+disabled = false
