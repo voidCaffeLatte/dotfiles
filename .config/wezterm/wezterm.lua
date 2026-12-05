@@ -31,7 +31,7 @@ config.win32_system_backdrop = "Acrylic"
 config.macos_window_background_blur = 40
 
 local font_with_fallback = wezterm.font_with_fallback({
-	"UDEV Gothic NFLG",
+	"Moralerspace Neon HW",
 })
 config.font = font_with_fallback
 local font_size = is_windows() and 10.0 or 12.0
