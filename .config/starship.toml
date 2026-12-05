@@ -16,6 +16,12 @@ symbol = "TF "
 [rust]
 disabled = true
 
+[nodejs]
+disabled = true
+
+[nix_shell]
+disabled = true
+
 [battery]
 disabled = true
 
