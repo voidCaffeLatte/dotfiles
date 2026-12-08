@@ -14,11 +14,12 @@
     ps = push
     fe = fetch
     rs = restore
+    rss = restore --staged
     re = reset
     rb = rebase
     cm = commit
     df = diff
-    ds = diff --staged
+    dfs = diff --staged
     lg = log --oneline --graph
     ss = stash
 [interactive]
