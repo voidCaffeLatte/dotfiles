@@ -51,6 +51,7 @@ in
     pkgs.mise
     pkgs.neovim
     pkgs.nodejs_24
+    pkgs.opentofu
     pkgs.ripgrep
     pkgs.starship
     pkgs.uv
