@@ -19,6 +19,9 @@ disabled = true
 [nodejs]
 disabled = true
 
+[package]
+disabled = true
+
 [nix_shell]
 disabled = true
 
