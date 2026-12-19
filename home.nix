@@ -121,6 +121,12 @@ in
     # EDITOR = "emacs";
   };
 
+  nix.gc = {
+    automatic = true;
+    dates = "weekly";
+    options = "--delete-older-than 20d";
+  };
+
   programs.direnv = {
     enable = true;
     nix-direnv.enable = true;
