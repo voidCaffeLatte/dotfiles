@@ -40,7 +40,6 @@ in
     codex-cli.packages.${pkgs.stdenv.hostPlatform.system}.default
     pkgs.antigravity-cli
     pkgs.delta
-    pkgs.direnv
     pkgs.fd
     pkgs.fish
     pkgs.fzf
@@ -120,6 +119,11 @@ in
   #
   home.sessionVariables = {
     # EDITOR = "emacs";
+  };
+
+  programs.direnv = {
+    enable = true;
+    nix-direnv.enable = true;
   };
 
   # Let Home Manager install and manage itself.
